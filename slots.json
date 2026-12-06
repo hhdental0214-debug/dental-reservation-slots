@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:38:53.516994+09:00",
+  "generated_at": "2026-12-07T08:54:48.456309+09:00",
   "period": {
     "from": "2026-12-07",
     "to": "2026-12-21"
@@ -9,7 +9,7 @@
       "name": "名古屋みなみ歯科・矯正歯科",
       "system": "stransa",
       "reservation_url": "https://reservation.stransa.co.jp/70f538a9b6b451966575ca5558321581/reserve/select-frame?web-menu-id=47367",
-      "updated_at": "2026-12-07T02:39:00.641372+09:00",
+      "updated_at": "2026-12-07T08:54:56.902078+09:00",
       "status": "ok",
       "slots": {
         "2026-12-07": [],
@@ -162,7 +162,7 @@
       "name": "エスカ歯科・矯正歯科",
       "system": "stransa",
       "reservation_url": "https://reservation.stransa.co.jp/ba3a0e991e36324d13bbc5829d110d05/reserve/select-frame?web-menu-id=5908",
-      "updated_at": "2026-12-07T02:39:06.896483+09:00",
+      "updated_at": "2026-12-07T08:55:03.541459+09:00",
       "status": "ok",
       "slots": {
         "2026-12-07": [
@@ -379,7 +379,7 @@
       "name": "いとデンタルクリニック",
       "system": "genie",
       "reservation_url": "https://reserve.dental/web/e97ee2-844/register/calendar?p1=new7",
-      "updated_at": "2026-12-07T02:39:17.563465+09:00",
+      "updated_at": "2026-12-07T08:55:13.830628+09:00",
       "status": "ok",
       "slots": {
         "2026-12-07": [
