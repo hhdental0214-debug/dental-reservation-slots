@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:43:17.022201+09:00",
+  "generated_at": "2026-12-27T18:48:32.262567+09:00",
   "period": {
     "from": "2026-12-27",
     "to": "2027-01-10"
@@ -9,7 +9,7 @@
       "name": "名古屋みなみ歯科・矯正歯科",
       "system": "stransa",
       "reservation_url": "https://reservation.stransa.co.jp/70f538a9b6b451966575ca5558321581/reserve/select-frame?web-menu-id=47367",
-      "updated_at": "2026-12-27T11:44:17.535482+09:00",
+      "updated_at": "2026-12-27T18:49:32.663974+09:00",
       "status": "error",
       "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://reservation.stransa.co.jp/70f538a9b6b451966575ca5558321581/reserve/select-frame?web-menu-id=47367\", waiting until \"networkidle\"\n",
       "slots": {}
@@ -18,19 +18,16 @@
       "name": "エスカ歯科・矯正歯科",
       "system": "stransa",
       "reservation_url": "https://reservation.stransa.co.jp/ba3a0e991e36324d13bbc5829d110d05/reserve/select-frame?web-menu-id=5908",
-      "updated_at": "2026-12-27T11:44:23.667243+09:00",
+      "updated_at": "2026-12-27T18:49:38.985757+09:00",
       "status": "ok",
       "slots": {
         "2026-12-27": [],
         "2026-12-28": [
-          "11:00",
           "11:30",
           "12:00",
           "15:30",
           "17:00",
-          "17:30",
-          "18:00",
-          "18:30"
+          "17:30"
         ],
         "2026-12-29": [],
         "2026-12-30": [],
@@ -119,7 +116,7 @@
       "name": "いとデンタルクリニック",
       "system": "genie",
       "reservation_url": "https://reserve.dental/web/e97ee2-844/register/calendar?p1=new7",
-      "updated_at": "2026-12-27T11:44:29.277809+09:00",
+      "updated_at": "2026-12-27T18:49:44.466222+09:00",
       "status": "ok",
       "slots": {},
       "menu": "矯正相談（無料）"
